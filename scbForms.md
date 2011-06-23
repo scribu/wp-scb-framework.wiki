@@ -1,5 +1,11 @@
 scbForms is a class that simplifies form generation.
 
+Why you should use it:
+
+* automatically handles escaping
+* given formdata, it finds the appropriate value and sets checked/selected attributes
+* wraps checkboxes and radio buttons in <label> tags so they're easier to click
+
 <h3>input($args, $formdata = array())</h3>
 
 This is the main method, with which you can generate one or more form elements of the same type,	including &lt;select&gt;s and &lt;textarea&gt;s.

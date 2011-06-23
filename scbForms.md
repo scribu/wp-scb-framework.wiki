@@ -2,7 +2,7 @@ scbForms is a class that simplifies form generation.
 
 Why you should use it:
 
-* automatically handles escaping
+* automatically handles escaping; no need to worry about XSS attacks anymore
 * given formdata, it finds the appropriate value and sets checked/selected attributes
 * wraps checkboxes and radio buttons in &lt;label> tags so they're easier to click
 

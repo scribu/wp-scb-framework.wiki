@@ -4,7 +4,7 @@ Why you should use it:
 
 * automatically handles escaping
 * given formdata, it finds the appropriate value and sets checked/selected attributes
-* wraps checkboxes and radio buttons in <label> tags so they're easier to click
+* wraps checkboxes and radio buttons in &lt;label> tags so they're easier to click
 
 <h3>input($args, $formdata = array())</h3>
 

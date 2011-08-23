@@ -1,5 +1,11 @@
 Welcome to the scb Framework wiki!
 
+To get a quick start on using the framework, see the example plugin on WordPress.org:
+
+http://wordpress.org/extend/plugins/scb-framework/
+
+The framework contains the following classes:
+
 * *[[scbForms]]* - form generator
 * *[[scbOptions]]* - option handling
 * *[[scbAdminPage]]* - admin page creation

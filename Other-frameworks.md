@@ -3,6 +3,7 @@ General frameworks:
 * https://github.com/Emerson/Sanity-Wordpress-Plugin-Framework
 * https://github.com/brichards/StartBox
 * https://github.com/Sitebase/wpframework
+* https://github.com/aaroncampbell/Xavisys-Plugin-Framework
 
 Settings frameworks:
 

@@ -1,8 +1,6 @@
 Welcome to the scb Framework wiki!
 
-To get a quick start on using the framework, see the example plugin on WordPress.org:
-
-http://wordpress.org/extend/plugins/scb-framework/
+To get a quick start on using the framework, see the [[example plugin|http://wordpress.org/extend/plugins/scb-framework/]] on WordPress.org.
 
 The framework contains the following classes:
 

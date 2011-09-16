@@ -10,3 +10,4 @@ Settings frameworks:
 * https://github.com/cheezburger/cheezcap
 * https://github.com/devinsays/options-framework-plugin
 * https://github.com/prettyboymp/voce-settings-api
+* https://github.com/jkudish/SLD-Options-Framework-for-WordPress

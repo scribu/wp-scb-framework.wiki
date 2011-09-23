@@ -11,5 +11,7 @@ The framework contains the following classes:
 * *[[scbWidget]]* - widget creation
 * *[[scbCron]]* - wp-cron handling
 * *[[scbTable]]* - database table creation
-* *[[scbUtil]]* - useful functions
 * *[[scbHooks]]* - automatic filter binding
+* *[[scbUtil]]* - useful functions
+  * [[html()]]
+

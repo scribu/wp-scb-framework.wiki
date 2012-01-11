@@ -1,4 +1,4 @@
-Welcome to the scb Framework wiki!
+Welcome to the scbFramework wiki!
 
 To get a quick start on using the framework, see the [[example plugin|http://wordpress.org/extend/plugins/scb-framework/]] on WordPress.org.
 

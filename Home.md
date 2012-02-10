@@ -29,10 +29,10 @@ Then, just require the load.php file:
 
 require dirname( __FILE__ ) . '/scb/load.php';
 
-# $option = new scbOption( 'my_plugin' );  // Error: scbOption class does not exist
+# $option = new scbOptions( 'my_plugin' );  // Error: scbOption class does not exist
 
 function my_plugin_init() {
-  $option = new scbOption( 'my_plugin' );  // OK
+  $option = new scbOptions( 'my_plugin' );  // OK
 
   ...
 }
@@ -52,5 +52,5 @@ Now, all the classes are available to all plugins and themes. For example, in yo
 ```php
 <?php
 
-$my_theme_options = new scbOption( 'my_theme_options' );
+$my_theme_options = new scbOptions( 'my_theme_options' );
 ```

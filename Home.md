@@ -21,7 +21,7 @@ There are two "official" ways to load the scbFramework files:
 
 1. Move the scbFramework folder to `wp-content/plugins/my-plugin/scb`.
 
-Then, just require the load.php file:
+Then, just require the `load.php` file:
 
 ```php
 <?php
@@ -29,7 +29,7 @@ Then, just require the load.php file:
 
 require dirname( __FILE__ ) . '/scb/load.php';
 
-# $option = new scbOptions( 'my_plugin' );  // Error: scbOption class does not exist
+# $option = new scbOptions( 'my_plugin' );  // Error: scbOptions class does not exist
 
 function my_plugin_init() {
   $option = new scbOptions( 'my_plugin' );  // OK

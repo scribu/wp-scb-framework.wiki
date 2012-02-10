@@ -1,7 +1,5 @@
 scbFramework is a collection of classes that speed up WordPress development.
 
-To get a quick start on using the framework, see the [[example plugin|http://wordpress.org/extend/plugins/scb-framework/]] on WordPress.org.
-
 The framework contains the following classes:
 
 * *[[scbForms]]* - form generator
@@ -54,3 +52,5 @@ Now, all the classes are available to all plugins and themes. For example, in yo
 
 $my_theme_options = new scbOptions( 'my_theme_options' );
 ```
+
+There's also an [[example plugin|http://wordpress.org/extend/plugins/scb-framework/]] on WordPress.org.

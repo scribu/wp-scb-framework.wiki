@@ -19,6 +19,10 @@ There are two "official" ways to load the scbFramework files:
 
 ### Loading from a plugin
 
+1. Move the scbFramework folder to `wp-content/plugins/my-plugin/scb`.
+
+Then, just require the load.php file:
+
 ```php
 <?php
 // Plugin Name: My plugin
@@ -38,7 +42,15 @@ scb_init( 'my_plugin_init' );
 
 ### Loading from a "must-use" plugin
 
-This method is recommended when you plan to use scbFramework on a site that you control. The classes will become available to all plugins and themes.
+This method is recommended when you plan to use scbFramework on a site that you control.
 
 1. Move the scbFramework folder to `wp-content/mu-plugins/scb` (create the directories as needed).
 1. Copy the [scb-load.php](http://plugins.svn.wordpress.org/scb-framework/trunk/scb-load.php) file into `wp-content/mu-plugins/`.
+
+Now, all the classes are available to all plugins and themes. For example, in your theme's `functions.php` file you can write:
+
+```php
+<?php
+
+$my_theme_options = new scbOption( 'my_theme_options' );
+```

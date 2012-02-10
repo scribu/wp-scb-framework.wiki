@@ -15,3 +15,31 @@ The framework contains the following classes:
 * *[[scbUtil]]* - useful functions
   * [[html()]]
 
+There are two "official" ways to load the scbFramework files:
+
+### Loading from a plugin
+
+```php
+<?php
+// Plugin Name: My plugin
+
+require dirname( __FILE__ ) . '/scb/load.php';
+
+# $option = new scbOption( 'my_plugin' );  // Error: scbOption class does not exist
+
+function my_plugin_init() {
+  $option = new scbOption( 'my_plugin' );  // OK
+
+  ...
+}
+
+scb_init( 'my_plugin_init' );
+```
+
+### Loading from a "must-use" plugin
+
+This method is recommended when you plan to use scbFramework on a site that you control. It will be loaded before any other plugin.
+
+1. Create a `scb` directory inside `wp-content/mu-plugins`.
+1. Copy all the files into `wp-content/mu-plugins/scb`.
+1. Copy the [scb-load.php](http://plugins.svn.wordpress.org/scb-framework/trunk/scb-load.php) file into `wp-content/mu-plugins/`.

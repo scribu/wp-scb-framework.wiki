@@ -38,8 +38,7 @@ scb_init( 'my_plugin_init' );
 
 ### Loading from a "must-use" plugin
 
-This method is recommended when you plan to use scbFramework on a site that you control. It will be loaded before any other plugin.
+This method is recommended when you plan to use scbFramework on a site that you control. The classes will become available to all plugins and themes.
 
-1. Create a `scb` directory inside `wp-content/mu-plugins`.
-1. Copy all the files into `wp-content/mu-plugins/scb`.
+1. Move the scbFramework folder to `wp-content/mu-plugins/scb` (create the directories as needed).
 1. Copy the [scb-load.php](http://plugins.svn.wordpress.org/scb-framework/trunk/scb-load.php) file into `wp-content/mu-plugins/`.

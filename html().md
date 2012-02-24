@@ -1,6 +1,6 @@
 `html()` is a function you can use for generating HTML.
 
-Note that the attributes are passed through `esc_attr()`, but the content is not escaped in any way.
+Note that the attributes are passed through `esc_attr()`, but _the content is not escaped_ in any way.
 
 ### Basic
 * Input:  `html( 'p', 'Hello world!' );`

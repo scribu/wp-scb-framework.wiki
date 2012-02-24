@@ -14,15 +14,18 @@ Note that the attributes are passed through `esc_attr()`, but _the content is no
 * Input:  `html( 'input', array( 'type' => 'checkbox', 'name' => 'foo', 'checked' => true ) );`
 * Output: `<input type="checkbox" name="foo" checked="checked" />`
 
+* Input:  `html( 'input', array( 'type' => 'checkbox', 'name' => 'foo', 'checked' => false ) );`
+* Output: `<input type="checkbox" name="foo" />`
+
 ### Multiple arguments as content
 
 Input:
 
 ```
 html( 'ul',
-  html( 'li', 'a' ),
-  html( 'li', 'b' )
+  html( 'li', 'foo' ),
+  html( 'li', 'bar' )
 );
 ```
 
-Output: `<ul><li>a</li><li>b</li></ul>`
+Output: `<ul><li>foo</li><li>bar</li></ul>`

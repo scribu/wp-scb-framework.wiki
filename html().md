@@ -12,7 +12,7 @@ Note that the attributes are passed through `esc_attr()`, but _the content is no
 
 ### Boolean Attributes
 * Input:  `html( 'input', array( 'type' => 'checkbox', 'name' => 'foo', 'checked' => true ) );`
-* Output: `<input type="checkbox" name="foo" checked />'
+* Output: `<input type="checkbox" name="foo" checked />`
 
 ### Multiple arguments as content
 

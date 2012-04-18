@@ -21,5 +21,5 @@ It also sets `$wpdb->example = $wpdb->prefix . 'example';` as a convenience, whe
 
 ```php
 <?php
-$wpdb->get_results( "SELECT * FROM $wpdb->example" );
+$results = $wpdb->get_results( "SELECT * FROM $wpdb->example" );
 ```

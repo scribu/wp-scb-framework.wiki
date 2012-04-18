@@ -15,6 +15,8 @@ function my_plugin_init() {
 }
 ```
 
+Note that it uses `dbDelta()` internally, so you will have to take care to add two spaces after PRIMARY KEY.
+
 This will take care of creating the table upon plugin activation (or upgrading it if it already exists) and uninstalling it when the plugin is deleted.
 
 It also sets `$wpdb->example = $wpdb->prefix . 'example';`. This is handing doing custom queries:

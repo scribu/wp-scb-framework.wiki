@@ -28,7 +28,7 @@ $results = $wpdb->get_results( "SELECT * FROM $wpdb->example" );
 
 ### Using functions
 
-If you're using scbFramework in a theme or in general want to take a more hands-on approach, you can use the underlying functions:
+If you're using scbFramework in a theme or if you need to take a more hands-on approach, you can use the underlying functions:
 
 ```php
 <?php

@@ -1,4 +1,4 @@
-To initialize:
+### Using scbTable
 
 ```php
 <?php
@@ -17,9 +17,31 @@ function my_plugin_init() {
 
 This will take care of creating the table upon plugin activation (or upgrading it if it already exists) and uninstalling it when the plugin is deleted.
 
-It also sets `$wpdb->example = $wpdb->prefix . 'example';` as a convenience, when doing custom queries:
+It also sets `$wpdb->example = $wpdb->prefix . 'example';`. This is handing doing custom queries:
 
 ```php
 <?php
 $results = $wpdb->get_results( "SELECT * FROM $wpdb->example" );
+```
+
+### Using functions
+
+If you're using scbFramework in a theme or in general want to take a more hands-on approach, you can use the underlying functions:
+
+```php
+<?php
+
+scb_register_table( 'example' );  // sets up $wpdb->example
+
+function my_install() {
+	scb_install_table( 'example', "
+		example_id int(20),
+		example varchar(100),
+		PRIMARY KEY  (example_id)
+	");
+}
+
+function my_uninstall() {
+	scb_uninstall_table( 'example' );
+}
 ```

@@ -18,7 +18,7 @@ function my_plugin_init() {
 Note that it uses `dbDelta()` internally, so there are some restrictions:
 
 * don't use ticks: ``
-* add two spaces after PRIMARY KEY: `PRIMARY KEY  (id)`
+* add two spaces after PRIMARY KEY
 
 This will take care of creating the table upon plugin activation (or upgrading it if it already exists) and uninstalling it when the plugin is deleted.
 

@@ -23,7 +23,7 @@ General args:
 	<li><em>extra</em> - string | array Extra HTML attributes like class, style etc.</li>
 </ul>
 
-checkbox specific arguments:
+'checkbox' specific arguments:
 
 <ul>
 	<li><em>choices</em> - array(value => label) | The possible values</li>

@@ -62,7 +62,7 @@ $data = array( 'size' => 'medium' );
 scbForms::input(array(
 	'type' => 'radio',
 	'name' => 'size',
-	'values' => array('small', 'medium', 'large')
+	'choices' => array('small', 'medium', 'large')
 ), $data);
 </pre>
 
@@ -76,7 +76,7 @@ $data = array( 'language' => 'en' );
 scbForms::input(array(
 	'type' => 'select',
 	'name' => 'language',
-	'values' => array( 'en' => 'English', 'fr' => 'French', 'de' => 'German' )
+	'choices' => array( 'en' => 'English', 'fr' => 'French', 'de' => 'German' )
 ), $data);
 </pre>
 

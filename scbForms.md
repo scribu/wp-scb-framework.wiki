@@ -23,23 +23,23 @@ General args:
 	<li><em>extra</em> - string | array Extra HTML attributes like class, style etc.</li>
 </ul>
 
-'checkbox' and 'radio' specific arguments:
+checkbox specific arguments:
 
 <ul>
-	<li><em>checked</em> => bool | string  Force the radio button to be checked or not</li>
+	<li><em>choices</em> - array(value => label) | The possible values</li>
+	<li><em>checked</em> - bool | string  Force the checkbox button to be checked or not</li>
 </ul>
 
-'select' specific arguments:
+'radio' and 'select' specific arguments:
 
 <ul>
 	<li><em>text</em> - bool | string  By default, an empty option is generated. This can be disabled by setting the text argument to <em>false</em></li>
+	<li><em>choices</em> - array(value => label) | The possible values</li>
+	<li><em>numeric</em> - bool (default: false)  If set to false, the method will attempt to convert a numeric choices array to an associative one</li>
 	<li><em>selected</em> - string  Force a certain option to be selected</li>
-	<li><em>numeric</em> - bool (default: false)  If set to false, the method will attempt to convert a numeric array to an associative one</li>
 </ul>
 
-
-
-$formdata is also an associative array with the formdata with which to pre-fill the elements.
+$formdata is also an associative array with the data with which to pre-fill the elements.
 
 <h3>Examples</h3>
 

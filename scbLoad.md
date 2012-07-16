@@ -6,4 +6,4 @@ Here's a general overview of how it works:
 2. Choose the candidate with the most recent version.
 3. Fire plugin activation hooks, if necessary. &larr; this is the trickiest part
 
-* A candidate is a folder containing the scbFramework classes.
+\* A candidate is a folder containing the scbFramework classes.

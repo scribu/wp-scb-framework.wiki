@@ -12,7 +12,7 @@ The framework contains the following classes:
 * *[[scbHooks]]* - automatic filter binding
 * *[[scbUtil]]* - useful functions
   * [[html()]]
-* *[[scbLoad4]]* - loads all the rest of the classes
+* *[[scbLoad]]* - loads all the rest of the classes
 
 There are two "official" ways to load the scbFramework files:
 

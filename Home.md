@@ -33,7 +33,7 @@ require dirname( __FILE__ ) . '/scb/load.php';
 function my_plugin_init() {
   $option = new scbOptions( 'my_plugin' );  // OK
 
-  ...
+  require_once dirname(__FILE__) . '/plugin-functions.php'; // using require() can cause activation errors
 }
 
 scb_init( 'my_plugin_init' );

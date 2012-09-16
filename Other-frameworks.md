@@ -7,7 +7,7 @@ General frameworks:
 Settings frameworks:
 
 * https://github.com/cheezburger/cheezcap
-* https://github.com/prettyboymp/voce-settings-api
+* https://github.com/voceconnect/voce-settings-api
 * https://github.com/devinsays/options-framework-plugin
 * https://github.com/devinsays/thematic-options
-* https://github.com/jkudish/SLD-Options-Framework-for-WordPress
+* https://github.com/leemason/NHP-Theme-Options-Framework

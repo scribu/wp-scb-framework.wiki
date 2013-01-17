@@ -14,9 +14,9 @@ scbFramework is a collection of classes that speed up WordPress development.
   * [[html()]]
 * *[[scbLoad]]* - loads all the rest of the classes
 
-There are two "official" ways to load the scbFramework files:
-
 ## Loading
+
+There are two "official" ways to load the scbFramework files:
 
 ### Loading from a plugin
 

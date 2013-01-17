@@ -1,6 +1,6 @@
 scbFramework is a collection of classes that speed up WordPress development.
 
-The framework contains the following classes:
+## Classes
 
 * *[[scbForms]]* - form generator
 * *[[scbOptions]]* - option handling
@@ -15,6 +15,8 @@ The framework contains the following classes:
 * *[[scbLoad]]* - loads all the rest of the classes
 
 There are two "official" ways to load the scbFramework files:
+
+## Loading
 
 ### Loading from a plugin
 

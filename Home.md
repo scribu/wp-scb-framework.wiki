@@ -30,8 +30,6 @@ Then, just require the `load.php` file:
 
 require dirname( __FILE__ ) . '/scb/load.php';
 
-# $option = new scbOptions( 'my_plugin' );  // Error: scbOptions class does not exist
-
 function my_plugin_init() {
   $option = new scbOptions( 'my_plugin' );  // OK
 
@@ -40,6 +38,10 @@ function my_plugin_init() {
 
 scb_init( 'my_plugin_init' );
 ```
+
+Instantiating a class *before* the my_plugin_init() function runs will result in a "class does not exist" fatal error.
+
+Instantiating a class *after* the my_plugin_init() function runs might result in strange malfunctions, as some of the `add_action()` calls from the class might become too late.
 
 ### Loading from a "must-use" plugin
 

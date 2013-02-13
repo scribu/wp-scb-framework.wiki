@@ -41,7 +41,7 @@ scb_init( 'my_plugin_init' );
 
 Instantiating a class *before* the my_plugin_init() function runs will result in a "class does not exist" fatal error.
 
-Instantiating a class *after* the my_plugin_init() function runs might result in strange malfunctions, as some of the `add_action()` calls from the class might become too late.
+Instantiating a class *later* than the `'plugins_loaded'` hook might result in malfunctions, since scb classes make various `add_action()` calls themselves.
 
 ### Loading from a "must-use" plugin
 

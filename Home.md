@@ -43,7 +43,7 @@ Instantiating a class *before* the my_plugin_init() function runs will result in
 
 Instantiating a class *later* than the `'plugins_loaded'` hook might result in malfunctions, since scb classes make various `add_action()` calls themselves.
 
-### Loading from a "must-use" plugin
+### Loading from `mu-plugins`
 
 This method is recommended when you plan to use scbFramework on a site that you control.
 

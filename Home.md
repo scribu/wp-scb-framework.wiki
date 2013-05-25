@@ -52,7 +52,7 @@ This method is recommended when you plan to use scbFramework on a site that you 
 
 ```php
 <?php
-/* wp-content/mu-plugins/scb-load.php
+// wp-content/mu-plugins/scb-load.php
 
 define( 'SCB_LOAD_MU', dirname( __FILE__ ) . '/scb/' );
 

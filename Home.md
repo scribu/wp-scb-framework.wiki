@@ -48,7 +48,28 @@ Instantiating a class *later* than the `'plugins_loaded'` hook might result in m
 This method is recommended when you plan to use scbFramework on a site that you control.
 
 1. Move the scbFramework folder to `wp-content/mu-plugins/scb` (create the directories as needed).
-1. Copy the [scb-load.php](http://plugins.svn.wordpress.org/scb-framework/trunk/scb-load.php) file into `wp-content/mu-plugins/`.
+1. Create a `wp-content/mu-plugins/scb-load.php` file with following contents:
+
+```php
+<?php
+/* wp-content/mu-plugins/scb-load.php
+
+define( 'SCB_LOAD_MU', dirname( __FILE__ ) . '/scb/' );
+
+foreach ( array(
+        'scbUtil', 'scbOptions', 'scbForms', 'scbTable',
+	'scbWidget', 'scbAdminPage', 'scbBoxesPage', 'scbPostMetabox',
+	'scbCron', 'scbHooks',
+) as $className ) {
+	include SCB_LOAD_MU . substr( $className, 3 ) . '.php';
+}
+
+function scb_init( $callback = '' ) {
+	if ( $callback )
+		call_user_func( $callback );
+}
+
+```
 
 Now, all the classes are available to all plugins and themes. For example, in your theme's `functions.php` file you can write:
 

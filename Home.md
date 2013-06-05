@@ -6,8 +6,8 @@ scbFramework is a collection of classes that speed up WordPress development.
 * *[[scbOptions]]* - option handling
 * *[[scbAdminPage]]* - admin page creation
 * *[[scbBoxesPage]]* - admin page with meta boxes
-* *[[scbWidget]]* - widget creation
-* *[[scbCron]]* - wp-cron handling
+* *[[scbWidget]]* - integration betwee WP_Widget and scbForms
+* *[[scbCron]]* - Object-oriented wp-cron handling
 * *[[scbTable]]* - database table creation
 * *[[scbHooks]]* - automatic filter binding
 * *[[scbUtil]]* - useful functions

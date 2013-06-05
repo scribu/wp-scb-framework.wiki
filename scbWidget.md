@@ -27,7 +27,7 @@ class MyWidget extends scbWidget {
 
 		echo html( 'p', $this->input( array(
 			'type' => 'textarea',
-			'name' => 'title',
+			'name' => 'description',
 			'desc' => __( 'Description:', 'my-textdomain' )
 		), $instance ) );
 	}

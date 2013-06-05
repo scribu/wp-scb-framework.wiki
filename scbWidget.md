@@ -12,6 +12,12 @@ class MyWidget extends scbWidget {
 		'description' => 'example'
 	);
 
+	function __construct() {
+		parent::__construct( 'my-widget', __( 'My Widget', 'my-textdomain' ), array(
+			'description' => __( 'An example widget', 'my-textdomain' )
+		) );
+	}
+
 	function form( $instance ) {
 		echo html( 'p', $this->input( array(
 			'type' => 'text',
@@ -31,5 +37,5 @@ class MyWidget extends scbWidget {
 	}
 }
 
-scbWidget::init( 'MyWidget', __FILE__, 'my-widget' );
+scbWidget::init( 'MyWidget' );
 ```

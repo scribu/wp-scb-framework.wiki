@@ -1,5 +1,7 @@
 scbFramework is a collection of classes that speed up WordPress development.
 
+For an example, see https://github.com/scribu/wp-scb-framework-example
+
 ## Classes
 
 * *[[scbForms]]* - form generator

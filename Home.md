@@ -1,6 +1,6 @@
-scbFramework is a collection of classes that speed up WordPress development.
+scbFramework is a collection of classes that speed up WordPress plugin and theme development.
 
-For an example, see https://github.com/scribu/wp-scb-framework-example
+For an example plugin, see https://github.com/scribu/wp-scb-framework-example
 
 ## Classes
 
